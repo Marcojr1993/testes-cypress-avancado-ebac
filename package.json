@@ -1,0 +1,15 @@
+{
+  "author": "",
+  "description": "Exercicio do modulo 23 da EBAC - Cypress avancado no Hub de Leitura",
+  "devDependencies": {
+    "cypress": "^15.9.0"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "name": "hub-de-leitura-cypress-avancado",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "test": "cypress run"
+  },
+  "version": "1.0.0"
+}
